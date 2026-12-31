@@ -51,3 +51,8 @@ Diretso ka rito: **[17 Video Effects →](video-effects/)**
 ---
 
 Bagong project ang idinadagdag habang natututo at nagbi-build ako. I-follow mo ako para sa susunod. 🚀
+
+
+## Creative Mastery | Free CTA resources
+
+**[Hanapin ang keyword at kunin ang free prompts](cta-resources/)**: ANIME, TAGA-EDIT-MO, LIST (100 effects), ANGLES at lahat ng ibang tutorial keywords.
