@@ -1,0 +1,46 @@
+FREE PROMPTS: GUMAWA NG SARILI MONG AI ANIME
+Mula sa Creative Mastery
+
+Kailangan mo: image generator, image-to-video tool, at Claude.
+Palitan ang mga nasa [bracket]. Gumamit ng SARILI mong karakter, hindi ng karakter mula sa totoong anime.
+
+--- 1: KUWENTO (Claude) ---
+Gumawa ka ng 30-second anime script tungkol sa [karakter at problema niya].
+Simulan sa pinakamalakas na eksena, hindi sa pagpapakilala.
+Bago mag-5 segundo, dapat malinaw kung ano ang puwedeng mawala sa kanya.
+Ibigay sa table: oras, eksena, linya, at galaw ng camera.
+
+--- 2: CHARACTER SHEET (image generator) ---
+Character reference sheet, 2D anime style, plain background.
+Show the same person in front, side and back view, plus a face close-up.
+[Edad, buhok, mata, damit]
+Fixed details: [peklat at kung saang pisngi], [gamit at kung saang kamay].
+Keep every detail the same in all views. No other characters.
+
+--- 3: LARAWAN NG EKSENA (image generator, isama ang character sheet) ---
+Vertical 9:16 anime film frame. Use the attached character sheet exactly.
+Scene: [sino, saan, ano ang ginagawa].
+Camera: [malapit, malayo, mula sa ibaba].
+Light: [oras at kulay ng ilaw].
+Exactly [bilang] characters. No text, no watermark.
+
+--- 4: PAGSUSURI (Claude, isama ang character sheet at mga larawan) ---
+Ikumpara mo ang bawat larawan sa character sheet.
+Suriin: peklat, buhok, damit, gamit, kung kaliwa o kanan, at bilang ng daliri.
+Gumawa ng table: PASADO o AYUSIN, at kung ano mismo ang mali.
+
+--- 5: PAGALAWIN (image-to-video, 3 segundo bawat clip) ---
+Single continuous anime shot. Keep the exact style, faces and colors of the first frame.
+Action: [isang galaw lang].
+Camera: [slow push in o maliit na shake].
+No new characters, no extra limbs, no text, no cut.
+
+--- 6: EDIT (Claude, isama ang mga clip, boses at tunog) ---
+I-edit mo ito bilang vertical video, 1080x1920.
+Simulan sa pinakamalakas na aksyon sa unang segundo. Walang intro.
+Tanggalin ang mahahabang pahinga pero huwag putulin ang mga linya.
+Lagyan ng malaking subtitle na hindi tumatakip sa mukha.
+Hinaan ang music tuwing may nagsasalita.
+Bago ibigay, suriin ang unang 5 segundo, ang tugma ng tunog, at ang subtitles.
+
+Tip: magsimula sa 3 hanggang 5 eksena lang. Kapag maayos na, saka mo pahabain.

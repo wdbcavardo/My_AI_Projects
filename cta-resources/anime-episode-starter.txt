@@ -1,0 +1,37 @@
+LIBRENG PROMPT: AI ANIME EPISODE
+Mula sa Creative Mastery
+
+Gumamit ng SARILI mong karakter. Iwasan ang mga karakter mula sa totoong anime, dahil puwedeng ma-report ang video mo.
+
+--- 1: CHARACTER SHEET (image generator) ---
+Character reference sheet, 2D anime style, plain background.
+Show the same person in front, side and back view, plus a face close-up.
+[Edad, buhok, mata, damit]
+Fixed details: [peklat at kung saang pisngi], [gamit at kung saang kamay].
+Keep every detail the same in all views. No other characters.
+
+--- 2: LARAWAN NG EKSENA (image generator, isama ang character sheet) ---
+Vertical 9:16 anime film frame. Use the attached character sheet exactly.
+Scene: [sino, saan, ano ang ginagawa].
+Camera: [malapit, malayo, mula sa ibaba].
+Light: [oras at kulay ng ilaw].
+Exactly [bilang] characters. No text, no watermark.
+
+--- 3: PAGSUSURI (Claude, isama ang character sheet at mga larawan) ---
+Ikumpara mo ang bawat larawan sa character sheet.
+Suriin: peklat, buhok, damit, gamit, kung kaliwa o kanan, at bilang ng daliri.
+Gumawa ng table: PASADO o AYUSIN, at kung ano mismo ang mali.
+Huwag kang mag-edit hangga't hindi ko inaaprubahan.
+
+--- 4: PAGALAWIN (image-to-video, 3 segundo bawat clip) ---
+Single continuous anime shot. Keep the exact style, faces and colors of the first frame.
+Action: [isang galaw lang].
+Camera: [slow push in o maliit na shake].
+No new characters, no extra limbs, no text, no cut.
+
+--- 5: EDIT (Claude) ---
+Pagsamahin mo ang mga larawan, clip, boses, at tunog ayon sa listahan ng oras.
+Lagyan ng mabagal na galaw ng camera ang mga larawan.
+Lagyan ng subtitle na hindi tumatakip sa mukha.
+Hinaan ang music tuwing may nagsasalita.
+I-export sa 1080x1920.

@@ -1,0 +1,34 @@
+LIBRENG PROMPT: 45-SECOND ANIME FIGHT
+Mula sa Creative Mastery
+
+Gumamit ng SARILI mong karakter. Iwasan ang mga karakter mula sa totoong anime, dahil puwedeng ma-report ang video mo.
+
+--- HAKBANG 1: FIRST FRAME (image generator) ---
+Vertical 9:16 key frame from a hand-drawn 2D shonen anime movie, bold ink outlines, flat cel shading,
+dramatic low angle. Two original characters face off, full bodies visible, a few meters apart.
+LEFT: [itsura ng bida], [KULAY 1] energy.
+RIGHT: [itsura ng kalaban], [KULAY 2] energy.
+BETWEEN THEM: [bagay para sa biro sa dulo], clearly visible.
+Background: [lugar]. Exactly two characters. No text, no logos, no watermark.
+
+--- HAKBANG 2: VIDEO (image-to-video, 45 segundo, 9:16) ---
+Hand-drawn 2D shonen anime fight, speed lines, smear frames, impact frames on every major hit.
+Keep both designs identical to the first frame. Exactly two fighters. No blood. No on-screen text.
+[0-4s] Standoff. Close-up on both faces.
+[4-11s] [Kalaban] attacks. [Bida] blocks, then counters.
+[11-19s] Fast exchange, both leap into the air and clash.
+[19-27s] [Kalaban] uses a ranged attack. [Bida] charges straight through it.
+[27-35s] Both unleash their ultimate move. White flash.
+[35-40s] Smoke clears. [Simula ng biro].
+[40-45s] [Punchline]. Hold.
+SOUND: no dialogue, epic drums, sudden silence at 35s.
+
+--- HAKBANG 3: EDIT (Claude) ---
+I-edit mo ang video na ito:
+1. Suriin ang bawat eksena at sabihin kung saan magulo ang katawan o galaw.
+2. Huwag i-regenerate. Gawing silhouette sa pulang langit ang bahaging magulo.
+3. Lagyan ng Taglish captions na sabay sa galaw, at hook sa unang 2 segundo.
+4. Ilagay ang logo ko sa kanang itaas, maliit lang.
+5. I-export sa 1080x1920 at i-save sa OUTPUT.
+
+TIP: gumawa muna ng 480p draft. Mas mura ito, at makikita mo na agad kung gumagana ang kuwento.
